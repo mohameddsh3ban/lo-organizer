@@ -23,19 +23,19 @@ That's it. The app installs WebView2 automatically if your PC doesn't have it.
    Apple Silicon M1–M4 and older Intel Macs).
 2. Double-click the `.dmg`, then **drag the LO Organizer icon onto the
    Applications folder**.
-3. Open **Applications**, then **right-click** LO Organizer → **Open**
-   (do NOT just double-click the first time).
-4. A box says "macOS cannot verify the developer." Click **Open**.
+3. Open **Applications** and double-click **LO Organizer**.
+4. macOS will say *"LO Organizer cannot be opened because Apple cannot check
+   it for malicious software"* — click **Done** (or Cancel).
+5. Open the Apple menu  → **System Settings** → **Privacy & Security**.
+6. Scroll down. You'll see a message: *"LO Organizer was blocked…"* with an
+   **Open Anyway** button next to it. Click **Open Anyway**.
+7. Confirm with your Mac password / Touch ID if asked.
+8. A final dialog asks *"Are you sure you want to open it?"* — click **Open**.
 
 After the first time, it opens normally by double-clicking.
 
-> **If Mac says the app "is damaged and can't be opened":** that's macOS being
-> strict about apps from outside the App Store. Open the **Terminal** app and
-> paste this one line, then press Enter:
-> ```
-> xattr -dr com.apple.quarantine "/Applications/LO Organizer.app"
-> ```
-> Then open the app normally.
+> **Older macOS (Monterey / Ventura)?** Instead of steps 5–8, just **right-click**
+> LO Organizer in Applications → **Open** → confirm **Open**.
 
 ---
 
