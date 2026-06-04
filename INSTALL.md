@@ -6,7 +6,7 @@ Download the file for your computer, then follow the steps. Takes under a minute
 
 ## 🪟 Windows
 
-1. Download **`LO Organizer_0.1.0_x64-setup.exe`**.
+1. Download **`LO.Organizer_0.1.0_x64-setup.exe`**.
 2. Double-click it.
 3. **If a blue box says "Windows protected your PC":**
    this is normal for new apps. Click **"More info"** → then **"Run anyway"**.
@@ -19,9 +19,8 @@ That's it. The app installs WebView2 automatically if your PC doesn't have it.
 
 ## 🍎 Mac
 
-1. Download **`LO Organizer_0.1.0_aarch64.dmg`** (Apple Silicon / M1–M4)
-   or **`LO Organizer_0.1.0_x64.dmg`** (older Intel Mac). If unsure, pick the
-   universal `.dmg`.
+1. Download **`LO.Organizer_0.1.0_universal.dmg`** (one file — works on both
+   Apple Silicon M1–M4 and older Intel Macs).
 2. Double-click the `.dmg`, then **drag the LO Organizer icon onto the
    Applications folder**.
 3. Open **Applications**, then **right-click** LO Organizer → **Open**

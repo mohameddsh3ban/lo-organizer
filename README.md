@@ -8,8 +8,8 @@ Built with React + Vite + Tauri.
 
 Get the installer for your computer from the **[Releases page](../../releases/latest)**:
 
-- **Windows** — `LO Organizer_*_x64-setup.exe`
-- **macOS** — `LO Organizer_*_aarch64.dmg` (Apple Silicon) or `*_x64.dmg` (Intel)
+- **Windows** — `LO.Organizer_*_x64-setup.exe`
+- **macOS** — `LO.Organizer_*_universal.dmg` (works on Apple Silicon + Intel)
 
 See **[INSTALL.md](INSTALL.md)** for step-by-step setup (and how to get past the
 first-launch security prompt on unsigned apps).
